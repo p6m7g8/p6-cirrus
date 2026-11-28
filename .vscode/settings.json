@@ -1,7 +1,13 @@
 {
     "cSpell.words": [
+        "boto",
+        "configservice",
+        "elbv",
         "fileb",
+        "httpstohttps",
         "iterm",
-        "keypair"
+        "keypair",
+        "mjson",
+        "pfunc"
     ]
 }
