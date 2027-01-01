@@ -1,0 +1,13 @@
+# ShellCheck policy for p6-cirrus (zsh sources, checked as bash).
+# ShellCheck has no zsh dialect. Only zsh false positives and style only
+# codes are disabled here, each with its reason; real findings are fixed in
+# the code, one off exceptions use a line level directive with a reason.
+# CI (p6-shell-lint) also passes -e SC1091,SC2016,SC2034,SC2155,SC3043.
+shell=bash
+
+# zsh does not word split or glob unquoted parameters; adding quotes would
+# change zsh empty argument elision.
+disable=SC2086
+
+# zsh: $(echo $x) is the idiom that forces IFS splitting of a parameter.
+disable=SC2116
