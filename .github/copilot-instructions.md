@@ -6,7 +6,7 @@ This repository, **p6-cirrus**, is a collection of Bash/Zsh helper functions and
 Key points:
 - Pure shell scripts (`.sh`) and one Zsh entrypoint (`p6-cirrus.zsh`).
 - Uses AWS CLI v2 (`p6_aws_cli_cmd` wrapper) extensively.
-- Contains GitHub Actions workflows for build (`p6df-build`), lint, release, stale, PR-lint, auto-approve, and merge queue.
+- Contains GitHub Actions workflows for build (`p6-dotfiles-build`), lint, release, stale, PR-lint, auto-approve, and merge queue.
 
 ## Build & Validation
 Always verify changes locally before pushing:
@@ -20,7 +20,7 @@ Always verify changes locally before pushing:
 4. Formatting
    - `shfmt -l -w lib/**/*.sh p6-cirrus.zsh`
 5. CI workflow
-   - The GitHub Actions `Build` job uses `p6m7g8-actions/p6df-build@main`. It runs similar syntax checks and linting.
+   - The GitHub Actions `Build` job uses `p6m7g8-actions/p6-dotfiles-build@main`. It runs similar syntax checks and linting.
 6. (Optional) Local CI emulation
    - Use `act` to run `.github/workflows/build.yml` if desired.
 
