@@ -77,7 +77,7 @@ p6_cirrus_alb_target_group_create() {
     local port=80
 
     p6_aws_cli_cmd elbv2 create-target-group \
-        "$name" \
+        "$tg_name" \
         $vpc_id \
         --protocol $protocol \
         --port $port

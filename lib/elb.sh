@@ -18,11 +18,12 @@ p6_cirrus_elb_create() {
     local subnet_type="${3:-Public}"
     local vpc_id="${4:-$AWS_VPC_ID}"
 
+    local listener="$listeners"
     local subnet_ids=$(p6_cirrus_ec2_subnet_ids_get "$subnet_type" "$vpc_id" | xargs)
 
     local my_listeners
     # for my $listener in $listeners; do
-    case listener in
+    case "$listener" in
     http)
         my_listeners="Protocol=http,LoadBalancerPort=80,InstanceProtocol=http,InstancePort=80"
         ;;
